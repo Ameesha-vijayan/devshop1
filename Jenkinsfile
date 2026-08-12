@@ -14,6 +14,7 @@ pipeline{
         sh '''
         rm -rf /var/www/html/*
         cp -r devshop1/* /var/www/html/
+        '''
         }
         }
         }
